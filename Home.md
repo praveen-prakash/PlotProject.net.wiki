@@ -1,10 +1,10 @@
 Welcome to the PlotProject.net wiki!
+It's a wrapper of Plot projects Dashboard API hook https://admin.plotprojects.com/docs/api/v1/
+For all https://github.com/Plotprojects
 
 https://www.plotprojects.com/
 
 Plot projects goal is to to provide an easy to use, but sophisticated solution that works for any kind of geofencing scenario and campaign. Targeting of customers in marketing has traditionally been very poor, but with Plot Projects, we have the opportunity to change that.
-
-It's a wrapper of Plot projects Dashboard API hook https://admin.plotprojects.com/docs/api/v1/
 
 Dashboard API
 Plot projects offer an API to add and modify geofences (locations) and notifications (campaigns) for the Plot plugin. When you want to manage the notifications using a visual interface then you can use our Dashboard.
